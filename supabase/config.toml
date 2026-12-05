@@ -1,0 +1,13 @@
+project_id = "cymtdkzjnepyyaynbswx"
+
+[functions.create-student]
+verify_jwt = false
+
+[functions.create-teacher]
+verify_jwt = false
+
+[functions.provision-user]
+verify_jwt = false
+
+[functions.reset-student-password]
+verify_jwt = false

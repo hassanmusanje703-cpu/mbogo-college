@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "React Native archive",
+    "outcome": "adapt to existing React website",
+    "status": "in_progress",
+    "next_action": "Recreate reference screens without replacing existing application"
+  },
+  {
+    "capability": "schema",
+    "source": "local AsyncStorage seed",
+    "outcome": "migrate",
+    "status": "in_progress",
+    "next_action": "Add attendance, fee records and messages to existing Cloud"
+  },
+  {
+    "capability": "records",
+    "source": "hardcoded example records",
+    "outcome": "preserve existing Cloud records",
+    "status": "verified",
+    "next_action": "Do not import demo records"
+  },
+  {
+    "capability": "auth identities",
+    "source": "demo login and role switch",
+    "outcome": "preserve existing Cloud authentication",
+    "status": "in_progress",
+    "next_action": "Keep existing accounts; exclude demo identity switching"
+  },
+  {
+    "capability": "authorization",
+    "source": "client-side assignment checks",
+    "outcome": "preserve server-enforced access",
+    "status": "in_progress",
+    "next_action": "Add policies for new modules"
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "two badge images",
+    "outcome": "reuse official project badge",
+    "status": "verified",
+    "next_action": "Use existing official assets"
+  },
+  {
+    "capability": "external providers",
+    "source": "no working provider integrations",
+    "outcome": "pending",
+    "status": "blocked",
+    "next_action": "SMS requires a delivery provider"
+  },
+  {
+    "capability": "public endpoints",
+    "source": "local teacherApi facade",
+    "outcome": "adapt existing Cloud functions",
+    "status": "in_progress",
+    "next_action": "Keep existing teacher marks RPC"
+  },
+  {
+    "capability": "callbacks",
+    "source": "none detected",
+    "outcome": "not applicable",
+    "status": "verified",
+    "next_action": "None"
+  },
+  {
+    "capability": "webhooks",
+    "source": "none detected",
+    "outcome": "not applicable",
+    "status": "verified",
+    "next_action": "None"
+  },
+  {
+    "capability": "schedules",
+    "source": "existing result expiry",
+    "outcome": "preserve",
+    "status": "in_progress",
+    "next_action": "Leave expiry unchanged"
+  },
+  {
+    "capability": "secrets",
+    "source": "none in source",
+    "outcome": "pending",
+    "status": "blocked",
+    "next_action": "SMS credentials required only for actual delivery"
+  },
+  {
+    "capability": "cutover",
+    "source": "existing published website",
+    "outcome": "preserve project",
+    "status": "in_progress",
+    "next_action": "Preview changes before publishing"
+  },
+  {
+    "capability": "verification",
+    "source": "source screens",
+    "outcome": "test",
+    "status": "pending",
+    "next_action": "Check real signed-in flows"
+  }
+]
